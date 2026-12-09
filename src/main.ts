@@ -77,3 +77,18 @@ console.log(`
       `)
 
 console.log("================================")
+
+/* 9. Skapa varningsmeddelanden */
+if (priority === 3 && !isCompleted)  {
+      console.log("Warning: This task has high priority!")
+}
+
+if (spentMinutes > estimatedMinutes) {
+      console.log("Warning: Estimated time exceeded!")
+} else if (spentMinutes === estimatedMinutes && !isCompleted) {
+      console.log("Warning: No estimated time remaining!")
+}
+
+if (isCompleted) {
+      console.log("Great job! This task is completed.")
+}
