@@ -7,6 +7,72 @@ let priority: number = 3;
 let estimatedMinutes: number = 60;
 let spentMinutes: number = 20;
 let isCompleted: boolean = false;
+// Wednesday 2. Skapa en array med uppgifter
+const tasks: string[] = ["Learn TypeScript"
+,"Practice CSS",
+"Learn Git",
+"Update portfolio",
+"Read documentation"]
+
+console.log(`The tasks are: ${tasks}`)
+
+// Wednesday 3. Lägg till en uppgift
+let newTask: string = "Learn React"
+
+if (!tasks.includes(newTask)) {
+      tasks.push(newTask)
+      console.log("New task is added")
+} else {
+      console.log("Task already exists!")
+}
+
+// Wednesday  4. Ta bort en uppgift
+
+let taskToRemove: string = "Practice CSS";
+
+const index = tasks.indexOf(taskToRemove);
+
+if (index >= 0)
+{
+      tasks.splice(index, 1)
+      console.log("Successfully removed task!")
+} else { console.log("Task not found!!!")}
+
+// Wednesday 5. Sök efter en uppgift
+let searchTask = "Learn Git";
+
+if (taskDescription.includes(searchTask))
+{
+      console.log("Task found!")
+} else {
+      console.log("Task not found!")
+}
+
+// Wednesday 6. Presentera alla uppgifter
+// Wednesday 7. Hantera en tom uppgiftslista
+if (tasks.length === 0)
+{
+      console.log("No tasks available.")
+} else {
+console.log("================================")
+console.log("          TASK TRACKER")
+console.log("================================")
+for (let index = 0; index<tasks.length; index++)
+{
+      console.log(`1. ${tasks[index]}`)
+}
+console.log(`--------------------------------
+Total tasks: ${tasks.length}
+================================`)
+}
+
+//  Wednesday 8. Skapa en kopia av uppgiftslistan
+const backupTasks = [...tasks]
+console.log(`Original tasks: ${tasks}`)
+
+backupTasks.push("Learn Python")
+console.log(`Original tasks: ${backupTasks}`)
+
 
 /* 3. Beräkna tidsåtgång */
 let remainingTime: number | null = null;
